@@ -1,9 +1,9 @@
 name: Jiahong Xiang
 email: xiangjh2022 AT mail.sustech.edu.cn
 links:
-  # - text: CV
-  #   target: /files/CV_JiahongXiang.pdf
-  #   download: true
+  - text: CV
+    target: /files/CV_JiahongXiang.pdf
+    download: false
   - text: Google Scholar
     target: https://scholar.google.com/citations?user=vbh5DCUAAAAJ
     download: false
@@ -15,4 +15,4 @@ address: |
   Southern University of Science and Technology <br/>
   Shenzhen, Guangdong 518055, China
 intro: |
-  I am Jiahong Xiang (香佳宏 in Chinese), a second-year Ph.D. student in the [Department of Computer Science and Engineering](https://cse.sustech.edu.cn/) at [Southern University of Science and Technology (SUSTech)](https://www.sustech.edu.cn/), supervised by [Prof. Yuqun Zhang](https://zhangyuqun.github.io/) and working closely with [Prof. Lingming Zhang](https://lingming.cs.illinois.edu/). My research focuses on **Long-Horizon Coding Agents**, **Reinforcement Learning for Debugging Agents**, and **Self-Improving Agent Systems**. Previously, I worked on greybox fuzzing and automated program repair.
+  I am Jiahong Xiang (香佳宏), a Ph.D. student in the [Department of Computer Science and Engineering](https://cse.sustech.edu.cn/) at [Southern University of Science and Technology (SUSTech)](https://www.sustech.edu.cn/), advised by [Prof. Yuqun Zhang](https://zhangyuqun.github.io/) and co-advised by [Prof. Lingming Zhang](https://lingming.cs.illinois.edu/) at [UIUC](https://siebelschool.illinois.edu/), where I will also be a visiting Ph.D. student. My research builds **context and execution infrastructure for long-horizon coding agents**—spanning structured context compilation ([Spine](https://arxiv.org/abs/2610.37224)), dynamic debugging interfaces ([ADI](files/fse2026-adi.pdf)), and runtime systems for self-evolving agent teams—building on my earlier work in program repair and grey-box fuzzing.

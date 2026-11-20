@@ -1,5 +1,5 @@
 - name: SpineCodex
-  desc: "Codex with Spine context management built in."
+  desc: "Open-source Codex distribution with subtask-tree context compilation, cutting long-horizon token cost by 32%–74%."
   install: "npm i -g @spinejit/spine-codex"
   note: "15K+ downloads"
   links:
@@ -7,9 +7,11 @@
       target: https://github.com/GhabiX/SpineCodex
     - text: npm
       target: https://www.npmjs.com/package/@spinejit/spine-codex
+    - text: Project Page
+      target: /SpineCodex/
 
 - name: Spine Plugins
-  desc: "Spine for the Pi and DeepSeek coding-agent harnesses."
+  desc: "Portable Spine context-compilation SDK and plugins for the Pi and DeepSeek coding-agent harnesses."
   install: "pi install npm:@spinejit/pi-spinejit"
   links:
     - text: GitHub
@@ -20,10 +22,18 @@
       target: https://www.npmjs.com/package/@spinejit/dsh-spinejit
 
 - name: ADI
-  desc: "Agent-centric debugging interface for LLM debugging agents (FSE 2026)."
+  desc: "Function-level dynamic debugging interface for coding agents (FSE 2026 Distinguished Paper)."
   install: "npm i -g @adi-tools/py"
   links:
     - text: GitHub
       target: https://github.com/GhabiX/ADI
     - text: npm
       target: https://www.npmjs.com/package/@adi-tools/py
+
+- name: Pi Extensions
+  desc: "Lightweight extensions for the Pi coding agent: compact process-tree TUI and cache-preserving side queries (/btw)."
+  links:
+    - text: pi-compact-tree
+      target: https://github.com/GhabiX/pi-compact-tree
+    - text: pi-btw-cached
+      target: https://github.com/GhabiX/pi-btw-cached

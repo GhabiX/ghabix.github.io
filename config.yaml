@@ -4,7 +4,7 @@ title: Homepage of Jiahong Xiang
 timeZone: Asia/Shanghai
 
 params:
-  description: Jiahong Xiang - PhD Student at SUSTech, focusing on Greybox Fuzzing, Program Repair, and Debugging Agents.
+  description: Jiahong Xiang - Ph.D. Student at SUSTech (incoming @ UIUC), building context and execution infrastructure for coding agents.
   title: Homepage of Jiahong Xiang
   images:
     - https://ghabix.github.io/images/avatar-og.jpg

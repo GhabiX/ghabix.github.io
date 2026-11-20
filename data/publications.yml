@@ -184,6 +184,9 @@ arxivPapers:
       - text: GitHub
         target: https://github.com/GhabiX/SpineCodex
         download: false
+      - text: Project Page
+        target: /SpineCodex/
+        download: false
     authors:
       - jiahong
       - kunqiu_chen
