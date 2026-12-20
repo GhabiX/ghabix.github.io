@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /files/
+Allow: /
 
-Sitemap: /sitemap.xml
+Sitemap: {{ "sitemap.xml" | absURL }}

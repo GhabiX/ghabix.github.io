@@ -1,4 +1,4 @@
 User-agent: *
-Disallow: /files/
+Allow: /
 
-Sitemap: /sitemap.xml
+Sitemap: https://ghabix.github.io/sitemap.xml
